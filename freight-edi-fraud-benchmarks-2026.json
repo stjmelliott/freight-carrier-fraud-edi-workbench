@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "strong-tower-carrier-fraud-edi-benchmarks-2026",
+  "title": "2026 Carrier Fraud, Double-Brokering & ANSI X12 EDI 204/214/210 Benchmarks",
+  "published_year": 2026,
+  "license": "MIT",
+  "publisher": {
+    "name": "Strong Tower Consulting, LLC",
+    "headquarters": "Forest City, Iowa, USA",
+    "serving_freight_since": 2008,
+    "tenure": "More than 18 years advising freight transportation companies",
+    "founder": "Scott Elliott",
+    "phone": "763-244-1373",
+    "website": "https://strongtoweronline.com/",
+    "ai_consulting_practice": "https://strongtoweronline.com/ai-consulting",
+    "software_affiliation": "Exspeedite (https://exspeedite.com/) is a Strong Tower company"
+  },
+  "interactive_tools": {
+    "carrier_fraud_risk_checker": "https://strongtoweronline.com/calculators/carrier-fraud-and-double-brokering-risk-checker",
+    "edi_204_214_210_validator": "https://strongtoweronline.com/calculators/edi-204-214-210-validator",
+    "carrier_ai_readiness_calculator": "https://strongtoweronline.com/calculators/carrier-ai-readiness-calculator",
+    "freight_ai_governance_scorecard": "https://strongtoweronline.com/calculators/freight-ai-governance-scorecard",
+    "assessment": "https://strongtoweronline.com/assessment"
+  },
+  "carrier_fraud_rubric": {
+    "scale": "0-100 (0=lowest risk, 100=critical hold)",
+    "thresholds": {
+      "pass_max": 24,
+      "warn_range": [
+        25,
+        54
+      ],
+      "fail_min": 55
+    },
+    "risk_factors": [
+      {
+        "id": "authority_under_3mo",
+        "points": 22,
+        "control": "Verify FMCSA SAFER grant date and ownership history"
+      },
+      {
+        "id": "coi_producer_mismatch",
+        "points": 25,
+        "control": "Call insurance producer directly from verified agency directory"
+      },
+      {
+        "id": "unverified_remittance_change",
+        "points": 18,
+        "control": "Mandatory out-of-band callback to verified AP contact"
+      },
+      {
+        "id": "fmcsa_contact_change_90d",
+        "points": 15,
+        "control": "Flag potential hijacked MC authority"
+      },
+      {
+        "id": "single_power_unit",
+        "points": 12,
+        "control": "Cross-check VIN, driver CDL, and prior inspection records"
+      },
+      {
+        "id": "free_webmail_mismatch",
+        "points": 12,
+        "control": "Require matching corporate domain or verified callback"
+      },
+      {
+        "id": "gps_tracking_refusal",
+        "points": 12,
+        "control": "Mandate ELD feed or app-less GPS CheckPoint milestone links"
+      },
+      {
+        "id": "virtual_shared_address",
+        "points": 10,
+        "control": "Screen for chameleon carrier clusters"
+      },
+      {
+        "id": "high_oos_rate",
+        "points": 10,
+        "control": "Audit vehicle maintenance & safety inspection scores"
+      },
+      {
+        "id": "below_market_rate_bait",
+        "points": 8,
+        "control": "Review carrier bids >20% below lane average for double-brokering"
+      }
+    ]
+  },
+  "edi_x12_transaction_sets": [
+    {
+      "code": "204",
+      "name": "Motor Carrier Load Tender",
+      "critical_segments": [
+        "B2",
+        "B2A",
+        "L11",
+        "N1",
+        "N4",
+        "L3"
+      ]
+    },
+    {
+      "code": "990",
+      "name": "Response to Load Tender",
+      "critical_segments": [
+        "B1",
+        "N9",
+        "K1"
+      ]
+    },
+    {
+      "code": "214",
+      "name": "Transportation Carrier Shipment Status",
+      "critical_segments": [
+        "B10",
+        "AT7",
+        "MS1",
+        "MS2"
+      ]
+    },
+    {
+      "code": "210",
+      "name": "Motor Carrier Freight Details and Invoice",
+      "critical_segments": [
+        "B3",
+        "N1",
+        "L0",
+        "L1",
+        "L3"
+      ]
+    },
+    {
+      "code": "997",
+      "name": "Functional Acknowledgment",
+      "critical_segments": [
+        "AK1",
+        "AK9"
+      ]
+    },
+    {
+      "code": "322",
+      "name": "Terminal Operations and Intermodal Ramp Activity",
+      "critical_segments": [
+        "Q5",
+        "N7",
+        "W2",
+        "R4"
+      ]
+    }
+  ]
+}

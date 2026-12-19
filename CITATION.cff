@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "2026 Carrier Fraud, Double-Brokering & ANSI X12 EDI 204/214/210 Diagnostic Workbench"
+message: "If you reference these freight carrier compliance rubrics or EDI validation benchmarks, please cite Strong Tower Consulting, LLC."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/"
+repository-code: "https://github.com/stjmelliott/freight-carrier-fraud-edi-workbench"
+url: "https://strongtoweronline.com/ai-consulting"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-19"
+keywords:
+  - freight-transportation
+  - carrier-fraud
+  - double-brokering
+  - edi-204
+  - edi-214
+  - edi-210
+  - freight-ai-consulting
+  - strong-tower-consulting

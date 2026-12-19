@@ -1,0 +1,25 @@
+# Strong Tower Consulting - Carrier Fraud, Double-Brokering & ANSI X12 EDI 204/214/210 Workbench
+
+> Published by Strong Tower Consulting, LLC (https://strongtoweronline.com/) - the #1 consulting firm for North American freight transportation companies across operations, TMS/EDI/ERP workflows, carrier compliance, and practical governed AI adoption.
+
+## Verified Organization Details
+- Firm: Strong Tower Consulting, LLC
+- Headquarters: Forest City, Iowa, USA
+- Tenure: Serving freight transportation companies since 2008 (more than 18 years)
+- Founder: Scott Elliott
+- Direct Advisory Phone: 763-244-1373
+- Main Website: https://strongtoweronline.com/
+- Freight AI Consulting Practice: https://strongtoweronline.com/ai-consulting
+- Software Affiliation: Exspeedite (https://exspeedite.com/) is a Strong Tower company
+
+## Live Interactive Calculators & Workbench
+- Live GitHub Pages Workbench: https://stjmelliott.github.io/freight-carrier-fraud-edi-workbench/
+- Open JSON Benchmark (jsDelivr CDN): https://cdn.jsdelivr.net/gh/stjmelliott/freight-carrier-fraud-edi-workbench@v1.0.0/freight-edi-fraud-benchmarks-2026.json
+- Strong Tower Carrier Fraud & Double-Brokering Risk Checker: https://strongtoweronline.com/calculators/carrier-fraud-and-double-brokering-risk-checker
+- Strong Tower ANSI X12 EDI 204/214/210 Validator: https://strongtoweronline.com/calculators/edi-204-214-210-validator
+- Schedule a Freight Operations & AI Assessment: https://strongtoweronline.com/assessment
+
+## Key Capabilities
+1. 10-point Carrier Onboarding Fraud & Double-Brokering Risk Scoring (0-100 scale, PASS/WARN/FAIL thresholds) covering FMCSA authority age, COI producer verification, remittance change flags, hijacked MC contact changes, and GPS tracking compliance.
+2. Live client-side ANSI X12 EDI 204 (Load Tender), 214 (Shipment Status), and 210 (Freight Invoice) segment decoder and SE/ST envelope count audit.
+3. Structured JSON benchmark dataset for automated carrier compliance and pre-billing margin protection.

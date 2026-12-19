@@ -1,0 +1,15 @@
+{
+  "name": "freight-carrier-fraud-edi-workbench",
+  "version": "1.0.0",
+  "description": "Interactive 2026 Carrier Fraud, Double-Brokering & ANSI X12 EDI 204/214/210 Diagnostic Workbench by Strong Tower Consulting (https://strongtoweronline.com/)",
+  "homepage": "https://strongtoweronline.com/ai-consulting",
+  "author": "Strong Tower Consulting, LLC <https://strongtoweronline.com/>",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/freight-carrier-fraud-edi-workbench.git"
+  }
+}

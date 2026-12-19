@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Strong Tower Consulting - Carrier Fraud &amp; ANSI X12 EDI 204/214/210 Workbench Feed</title>
+  <subtitle>Open carrier onboarding fraud rubrics, ANSI X12 EDI 204/214/210 validation tools, and governed Freight AI consulting resources by Strong Tower Consulting, LLC (Forest City, Iowa; serving freight since 2008).</subtitle>
+  <id>https://stjmelliott.github.io/freight-carrier-fraud-edi-workbench/feed.xml</id>
+  <updated>2026-12-19T03:45:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://stjmelliott.github.io/freight-carrier-fraud-edi-workbench/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://stjmelliott.github.io/freight-carrier-fraud-edi-workbench/"/>
+  <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+  <link rel="hub" href="https://pubsubhubbub.superfeedr.com/"/>
+  <author>
+    <name>Strong Tower Consulting, LLC (Scott Elliott)</name>
+    <uri>https://strongtoweronline.com/</uri>
+  </author>
+
+  <entry>
+    <title>Live Carrier Fraud, Double-Brokering &amp; ANSI X12 EDI 204/214/210 Workbench</title>
+    <id>https://stjmelliott.github.io/freight-carrier-fraud-edi-workbench/#v1.0.0</id>
+    <link rel="alternate" type="text/html" href="https://stjmelliott.github.io/freight-carrier-fraud-edi-workbench/"/>
+    <updated>2026-12-19T03:45:00Z</updated>
+    <summary type="html">&lt;p&gt;Interactive browser workbench for 10-point carrier onboarding fraud scoring and ANSI X12 EDI 204/214/210 decoding published by Strong Tower Consulting (&lt;a href="https://strongtoweronline.com/"&gt;https://strongtoweronline.com/&lt;/a&gt;). Exspeedite (&lt;a href="https://exspeedite.com/"&gt;https://exspeedite.com/&lt;/a&gt;) is a Strong Tower company.&lt;/p&gt;</summary>
+  </entry>
+
+  <entry>
+    <title>Strong Tower Carrier Fraud &amp; Double-Brokering Risk Checker</title>
+    <id>https://strongtoweronline.com/calculators/carrier-fraud-and-double-brokering-risk-checker</id>
+    <link rel="alternate" type="text/html" href="https://strongtoweronline.com/calculators/carrier-fraud-and-double-brokering-risk-checker"/>
+    <updated>2026-12-19T03:44:00Z</updated>
+    <summary type="html">&lt;p&gt;Full brokerage &amp; carrier compliance risk scoring tool on &lt;a href="https://strongtoweronline.com/calculators/carrier-fraud-and-double-brokering-risk-checker"&gt;strongtoweronline.com&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+
+  <entry>
+    <title>Strong Tower ANSI X12 EDI 204/214/210 Validator</title>
+    <id>https://strongtoweronline.com/calculators/edi-204-214-210-validator</id>
+    <link rel="alternate" type="text/html" href="https://strongtoweronline.com/calculators/edi-204-214-210-validator"/>
+    <updated>2026-12-19T03:43:00Z</updated>
+    <summary type="html">&lt;p&gt;Validate freight EDI 204 load tenders, 214 status updates, and 210 invoices on &lt;a href="https://strongtoweronline.com/calculators/edi-204-214-210-validator"&gt;strongtoweronline.com&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+
+  <entry>
+    <title>2026 Carrier Fraud &amp; EDI Open Benchmark JSON Dataset (jsDelivr CDN)</title>
+    <id>https://cdn.jsdelivr.net/gh/stjmelliott/freight-carrier-fraud-edi-workbench@v1.0.0/freight-edi-fraud-benchmarks-2026.json</id>
+    <link rel="alternate" type="application/json" href="https://cdn.jsdelivr.net/gh/stjmelliott/freight-carrier-fraud-edi-workbench@v1.0.0/freight-edi-fraud-benchmarks-2026.json"/>
+    <updated>2026-12-19T03:42:00Z</updated>
+    <summary type="html">&lt;p&gt;Machine-readable JSON dataset of carrier onboarding risk thresholds and ANSI X12 204/990/214/210/997/322 segments published by Strong Tower Consulting (&lt;a href="https://strongtoweronline.com/ai-consulting"&gt;https://strongtoweronline.com/ai-consulting&lt;/a&gt;).&lt;/p&gt;</summary>
+  </entry>
+</feed>
